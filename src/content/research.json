@@ -1,0 +1,46 @@
+{
+  "topics": [
+    {
+      "id": "routing",
+      "title": { "zh": "Reference-Compatible Adaptive Routing", "en": "Reference-Compatible Adaptive Routing" },
+      "status": { "zh": "Ongoing · 核心方向", "en": "Ongoing · Main research focus" },
+      "summary": {
+        "zh": "我在研究如何按请求选择模型，在严格控制模型替换带来的新增错误风险（New Error Risk Control）的前提下，降低大语言模型的整体推理成本。",
+        "en": "I study how to route each request to a model that lowers overall inference cost while keeping strict control over the risk of introducing errors that the reference model would have avoided."
+      },
+      "diagram": null, "equations": [], "results": []
+    },
+    {
+      "id": "dllm",
+      "title": { "zh": "DLLM 对齐算法研究", "en": "Alignment Algorithms for Diffusion LLMs" },
+      "status": { "zh": "In Preparation · 拟投 ACL 2027", "en": "In Preparation · Targeting ACL 2027" },
+      "summary": {
+        "zh": "探索适用于扩散大语言模型（Diffusion LLM）的对齐算法。",
+        "en": "I’m exploring alignment algorithms designed for diffusion large language models."
+      },
+      "diagram": null, "equations": [], "results": []
+    },
+    {
+      "id": "baai",
+      "title": { "zh": "北京智源人工智能研究院（BAAI）· 智源大模型安全中心", "en": "Beijing Academy of Artificial Intelligence (BAAI) · Large Model Safety Center" },
+      "status": { "zh": "2026.08.05 – 至今", "en": "2026.08.05 – Present" },
+      "summary": { "zh": "在智源大模型安全中心开展大模型安全研究。", "en": "My research at BAAI focuses on the safety of large language models." },
+      "diagram": null, "equations": [], "results": []
+    }
+  ],
+  "publications": [
+    {
+      "id": "rmsi",
+      "title": "RMSI-Stereo: Reliability-Aware Monocular-Stereo Interaction for Generalizable Stereo Matching",
+      "role": { "zh": "第一作者", "en": "First Author" },
+      "venue": "ICASSP 2027",
+      "status": "Under Review"
+    },
+    {
+      "id": "dllm",
+      "title": "DLLM Alignment Paper",
+      "venue": "ACL 2027",
+      "status": "In Preparation"
+    }
+  ]
+}

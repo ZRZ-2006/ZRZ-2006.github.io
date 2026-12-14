@@ -1,0 +1,13 @@
+{
+  "story": {
+    "zh": "2023 年，我开始追波士顿凯尔特人的比赛。最喜欢的球员是 0 号杰森·塔图姆。以他的身高，运球变向还能这么流畅，接一个撤步，出手又稳又准。更让我喜欢的是，投完这球，他回到另一端还能接下防守重任。",
+    "en": "I started following the Boston Celtics in 2023. My favorite player is Jayson Tatum, number zero. I love how smoothly he changes direction at his height and how precisely he shoots off a step-back. Then he gets back down the floor and takes on a tough defensive assignment."
+  },
+  "banner18": {
+    "zh": "2024 年，凯尔特人拿下队史第 18 冠。我从 2023 年开始追的这支球队，终于又在主场升起了一面绿旗。",
+    "en": "In 2024, the Celtics won their 18th championship. For the first time since I started following Boston, I got to see a new green banner go up in the Garden."
+  },
+  "championships": [1957, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1974, 1976, 1981, 1984, 1986, 2008, 2024],
+  "gallery": ["/img/tatum-1.jpg", "/img/tatum-2.jpg", "/img/tatum-3.jpg", "/img/tatum-4.jpg"],
+  "moments": []
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<link rel="icon" href="/clover.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAZER #0 · WP1 动作核验</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;overflow:hidden;background:radial-gradient(ellipse at 50% 34%,#fefff8 0%,#e6f1ec 52%,#c0d5cd 100%);color:#103c30;font:500 16px Inter,"Microsoft YaHei",sans-serif}
+  canvas{display:block;width:100vw;height:100vh}
+  header,footer{position:fixed;left:3.5vw;right:3.5vw;display:flex;justify-content:space-between;pointer-events:none}
+  header{top:5.4vh;align-items:flex-start}
+  h1{font:400 clamp(28px,3.3vw,84px)/1.06 Anton,sans-serif;letter-spacing:-.02em;text-transform:uppercase;margin:1.4vh 0}
+  p{margin:0;color:#3e6259;font-size:clamp(13px,1.06vw,26px);font-weight:600;letter-spacing:.08em}
+  b{font-weight:800;color:#00653f}
+  small{font-size:clamp(11px,.82vw,24px);font-weight:670;letter-spacing:.14em;text-transform:uppercase}
+  small::before{content:'';display:inline-block;width:1.8em;height:.23em;background:#c09847;margin:0 .7em .2em 0}
+  aside{text-align:right}
+  aside b{display:block;font:400 2vw/1.2 Anton,sans-serif}
+  aside p{font:600 .8vw/2.6 Inter,sans-serif;letter-spacing:.12em}
+  footer{bottom:2.6vh;align-items:center;gap:1.7vw;height:3.8vh;font-variant-numeric:tabular-nums;background:#edf6f0ed;border-radius:4px;padding:0 .9vw}
+  .tight header{top:3.2vh}
+  .tight header>*{background:#edf6f0ed;padding:.56vw .84vw;border-radius:4px}
+  .tight h1{font-size:2.6vw;margin:.8vh 0}
+  footer span{font-weight:720;letter-spacing:.08em;font-size:.95vw}
+  #rail{height:3px;background:#abc5b9;flex:1;position:relative}
+  #rail i{display:block;height:100%;background:#00653f;transform-origin:left center}
+  #rail em{background:#b58634;height:13px;width:3px;position:absolute;top:-5px;}
+  #load{position:fixed;top:47%;width:100%;text-align:center}
+  nav{position:fixed;bottom:10%;left:3.5vw;display:flex;gap:8px;flex-wrap:wrap;max-width:33vw}
+  button,select{font:inherit;background:#f3f7f2;color:inherit;cursor:pointer;border:1px solid #b7c8bd;border-radius:5px;padding:8px 14px}
+  input{accent-color:#00653f;cursor:pointer}
+  .capture nav{display:none}
+  @media (max-width:800px){aside p,footer span{font-size:11px}aside b{font-size:20px}h1{font-size:24px}}
+</style>
+<canvas></canvas>
+<header>
+  <section><small id="count">WP1 · MOTION</small><h1></h1><p id="title"></p></section>
+  <aside><b>RAZER &nbsp;#0</b><p>WP1 &nbsp; / &nbsp; MIXAMO &nbsp;·&nbsp; BRYCE</p></aside>
+</header>
+<footer><span id="time"></span><div id="rail"><i></i></div><span id="total"></span></footer>
+<nav><select aria-label="选择动作"></select><select id="lens" aria-label="切换景别"></select><button id="play">暂停</button><button id="speed">0.28×</button><input type="range" min="0" step=".25" aria-label="拖动逐帧查看"></nav>
+<p id="load">正在解码动作库…</p>
+<script type="module" src="./rig-preview.mjs"></script>
+</html>

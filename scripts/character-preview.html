@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<link rel="icon" href="/clover.svg">
+<title>WP2 · 角色灯光与蒙皮核验</title>
+<style>
+ *{box-sizing:border-box}body{margin:0;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#fffffb 2%,#f2efe6 46%,#c9ddd0);font-family:Inter,"Microsoft YaHei",sans-serif;color:#103c30}
+ canvas{display:block;width:100vw;height:100vh}
+ header,footer{position:fixed;left:3vw;right:3vw;pointer-events:none;display:flex;justify-content:space-between;align-items:start}
+ header{top:5.2vh}footer{bottom:4.2vh;align-items:center}
+ h1,p{margin:0}h1{font:400 3.2vw/1.4 Anton,sans-serif;letter-spacing:.012em;text-transform:uppercase}
+ p{font-size:.91vw;font-weight:650;letter-spacing:.11em}small{font-size:.83vw;letter-spacing:.14em;font-weight:680}
+ small:before{content:"";display:inline-block;width:1.62vw;height:.19vw;background:#b89251;margin-right:.56vw;vertical-align:middle}
+ nav{display:flex;position:fixed;gap:6px;bottom:9vh;left:3vw;flex-wrap:wrap;max-width:33vw}
+ button,select{color:inherit;font:inherit;font-size:14px;border:1px solid #aabeb0;border-radius:4px;background:#fcfaf2;padding:7px 12px;cursor:pointer}
+ .capture nav{display:none}
+</style>
+<canvas></canvas>
+<header><div><small>RAZER &nbsp; / &nbsp; 02</small><h1></h1><p id="view"></p></div><p id="model"></p></header>
+<footer><small>CHARACTER STUDY &nbsp; / &nbsp; WP2</small><p id="bottom"></p></footer>
+<nav></nav>
+<script type="module" src="./character-preview.mjs"></script>
+</html>

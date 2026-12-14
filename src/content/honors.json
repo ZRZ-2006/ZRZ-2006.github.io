@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ns26", "date": "2026",
+    "title": { "zh": "国家奖学金", "en": "National Scholarship" },
+    "note": { "zh": "连续两年蝉联", "en": "Second consecutive year" }
+  },
+  {
+    "id": "ns25", "date": "2025",
+    "title": { "zh": "国家奖学金", "en": "National Scholarship" }
+  },
+  {
+    "id": "merit26", "date": "2026",
+    "title": { "zh": "华中科技大学 校三好学生", "en": "University Merit Student · HUST" }
+  },
+  {
+    "id": "merit25", "date": "2025",
+    "title": { "zh": "华中科技大学 校三好学生", "en": "University Merit Student · HUST" }
+  },
+  {
+    "id": "excellence25", "date": "2025",
+    "title": { "zh": "华中科技大学 本科特优生", "en": "Distinguished Undergraduate · HUST" },
+    "note": { "zh": "2025 年评选", "en": "Selected in 2025" }
+  },
+  {
+    "id": "infosec26", "date": "2026.08", "project": "jianlan",
+    "title": { "zh": "第十九届全国大学生信息安全竞赛（作品赛）全国三等奖", "en": "National Third Prize · 19th National College Student Information Security Competition, Project Track" },
+    "note": { "zh": "鉴澜", "en": "Jianlan" }
+  },
+  {
+    "id": "crypto25", "date": "2025.11", "project": "ntt",
+    "title": { "zh": "第十届全国密码技术竞赛 全国三等奖", "en": "National Third Prize · 10th National Cryptography Technology Competition" },
+    "note": { "zh": "高性能 NTT 加速", "en": "High-Performance NTT Acceleration" }
+  }
+]

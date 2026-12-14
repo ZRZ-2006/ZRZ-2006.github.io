@@ -1,0 +1,39 @@
+{
+  "name": { "zh": "张瑞泽", "en": "RAZER ZHANG" },
+  "number": 0,
+  "position": "PF",
+  "heightCm": 184,
+  "heightImperial": "6'0½\"",
+  "weightKg": 76,
+  "hand": { "zh": "右手", "en": "Right" },
+  "school": { "zh": "华中科技大学", "en": "Huazhong University of Science and Technology" },
+  "major": { "zh": "信息安全专业", "en": "Information Security" },
+  "cohort": { "zh": "2024 级本科（大三）", "en": "Third-year undergraduate · Entered in 2024" },
+  "quote": "Concentration and mental toughness are the margins of victory.",
+  "attribution": "Bill Russell",
+  "ratings": [
+    { "label": { "zh": "幽默感", "en": "Humor" }, "score": 94 },
+    { "label": { "zh": "抗压心态", "en": "Composure" }, "score": 91 },
+    { "label": { "zh": "好奇心", "en": "Curiosity" }, "score": 96 },
+    { "label": { "zh": "执行力", "en": "Hustle" }, "score": 92 },
+    { "label": { "zh": "熬夜续航", "en": "Night Stamina" }, "score": 97 },
+    { "label": { "zh": "学习速度", "en": "Learning IQ" }, "score": 93 }
+  ],
+  "bio": {
+    "zh": [
+      "大家好，我是张瑞泽，叫我 Razer 就好。和新朋友一起打球，通常一场还没打完，我就已经跟大家开起玩笑了。真到了最后一攻，我反倒会安静下来，看看谁跑出了空位。",
+      "我在华中科技大学读信息安全，研究兴趣是 AI 安全。最近我在琢磨，能不能让大模型少花些推理成本，同时把替换模型带来的新错误控制在可接受的范围内。",
+      "离开电脑，我喜欢打大前锋，穿 0 号。我也是凯尔特人的铁杆球迷。聊起塔图姆的撤步，我大概很难收住话头。"
+    ],
+    "en": [
+      "I’m Ruize Zhang. Call me Razer. Give me one pickup game with a group of strangers and I’ll be cracking jokes before the final whistle. On the last possession I tend to go quiet and look for the open teammate.",
+      "I study Information Security at Huazhong University of Science and Technology. My research is in AI safety. Lately I’ve been asking how much we can save on inference while keeping new errors from switching models under control.",
+      "On the court I play power forward and wear number zero. I’m a die-hard Boston Celtics fan. Ask me about Tatum’s step-back and we might be here a while."
+    ]
+  },
+  "email": "ruizezhang@hust.edu.cn",
+  "github": "ZRZ-2006",
+  "resume": "/resume.pdf",
+  "downloadName": "简历-张瑞泽.pdf",
+  "announcement": "AND NOW…\nSTARTING AT POWER FORWARD… 6'0½\"…\nFROM HUAZHONG UNIVERSITY OF SCIENCE & TECHNOLOGY…\nNUMBER ZERO… RAZER ZHANG!"
+}

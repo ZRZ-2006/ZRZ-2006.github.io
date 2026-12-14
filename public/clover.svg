@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <g fill="#2bff88">
+    <path id="leaf" d="M48 50C45 43 24 34 25 18C26 5 41 3 48 13C55 3 70 5 71 18C72 33 52 43 48 50Z"/>
+    <use href="#leaf" transform="rotate(120 48 48)"/>
+    <use href="#leaf" transform="rotate(240 48 48)"/>
+    <path d="M46 44Q50 71 35 85L44 91Q55 73 50 44Z"/>
+  </g>
+</svg>

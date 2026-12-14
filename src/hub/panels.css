@@ -1,0 +1,5 @@
+.fan-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:.55em;margin:1.7em 0}
+.fan-wall img{width:100%;height:min(22vh,18vw);display:block;object-fit:cover;border:1px solid var(--sand)}
+.fan-wall img:hover{outline:2px solid #6ddf99}
+.resume-sheet{padding:2em 1.7em;border:1px solid #e3bf78;border-left:5px solid var(--sand);margin-bottom:2.2em;background:linear-gradient(110deg,#05422e,#043120)}
+#panel-body .resume-sheet h3{font:900 2em var(--body);margin:.47em 0;color:#fff8dd}

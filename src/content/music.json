@@ -1,0 +1,48 @@
+{
+  "artist": { "zh": "许嵩", "en": "Vae Xu" },
+  "defaultTrack": "nsy",
+  "fadeIn": 1.2,
+  "fadeOut": 1.8,
+  "tracks": [
+    {
+      "id": "nsy",
+      "title": { "zh": "南山忆", "en": "Memories of the Southern Mountain" },
+      "start": 111.5, "end": 141,
+      "excerpt": {
+        "zh": "独揽月下萤火，照亮一纸寂寞。\n追忆那些什么，你说的爱我。\n花开后花又落，轮回也没结果。\n苔上雪告诉我，你没归来过。",
+        "en": "Alone, I gather fireflies beneath the moon to light a lonely page.\nWhat was I remembering? You saying you loved me.\nFlowers bloom and fall, another cycle comes to nothing.\nSnow on the moss tells me you never came back."
+      },
+      "cover": "/img/records/nsy.webp"
+    },
+    {
+      "id": "sd",
+      "title": { "zh": "天龙八部之宿敌", "en": "Demi-Gods and Semi-Devils · Nemesis" },
+      "start": 59.5, "end": 86.5,
+      "excerpt": {
+        "zh": "当恩怨各一半我怎么圈揽……\n我借你的孤单今生恐怕难还。",
+        "en": "With kindness and resentment in equal measure, how can I hold them both?\nI fear this lifetime is too short to repay the solitude I borrowed from you."
+      },
+      "cover": "/img/records/sd.webp"
+    },
+    {
+      "id": "rgds",
+      "title": { "zh": "如果当时", "en": "If Only Back Then" },
+      "start": 74, "end": 112,
+      "excerpt": {
+        "zh": "红雨瓢泼泛起了回忆怎么潜……\n如果当时我们能不那么倔强，现在也不那么遗憾。",
+        "en": "Crimson rain pours down. How can I sink beneath the memories it stirs?\nHad we been less stubborn then, we might have fewer regrets today."
+      },
+      "cover": "/img/records/rgds.webp"
+    },
+    {
+      "id": "sszj",
+      "title": { "zh": "山水之间", "en": "Between Mountains and Rivers" },
+      "start": 86.5, "end": 115.5,
+      "excerpt": {
+        "zh": "落花雨，你飘摇的美丽……\n我愿意化浮萍躺湖心，只陪你泛岁月的涟漪。",
+        "en": "A shower of petals, your beauty drifting on the wind.\nI’d float like duckweed in the heart of the lake, beside you through the ripples of the years."
+      },
+      "cover": "/img/records/sszj.webp"
+    }
+  ]
+}

@@ -1,77 +1,100 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruize Zhang | Homepage</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 850px;
-            margin: 60px auto;
-            padding: 20px;
-            line-height: 1.8;
-            color: #333;
-        }
-
-        h1 {
-            color: #193b60;
-            font-size: 36px;
-        }
-
-        h2 {
-            color: #193b60;
-            border-bottom: 1px solid #ddd;
-        }
-
-        a {
-            color: #2563eb;
-            text-decoration: none;
-        }
-    </style>
-</head>
-
-<body>
-
-    <h1>Ruize Zhang (张瑞泽)</h1>
-
-    <p>
-        Undergraduate Student in Information Security<br>
-        Huazhong University of Science and Technology
-    </p>
-
-    <a href="https://github.com/ZRZ-2006">GitHub</a>
-
-    <h2>About Me</h2>
-
-    <p>
-        I am an undergraduate student at the School of
-        Cyber Science and Engineering, Huazhong University
-        of Science and Technology (HUST).
-    </p>
-
-    <h2>Research Interests</h2>
-
-    <ul>
-        <li>Large Language Models</li>
-        <li>AI Safety and Alignment</li>
-        <li>Reinforcement Learning</li>
-        <li>Agentic AI</li>
-        <li>Cybersecurity</li>
-    </ul>
-
-    <h2>Publications</h2>
-    <p>Coming soon.</p>
-
-    <h2>Research Experience</h2>
-    <p>Coming soon.</p>
-
-    <h2>Honors & Awards</h2>
-    <ul>
-        <li>National Scholarship</li>
-    </ul>
-
-</body>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="张瑞泽，华中科技大学信息安全专业本科生，研究方向为 AI 安全，波士顿凯尔特人球迷。">
+    <meta name="theme-color" content="#07120B">
+    <link rel="icon" type="image/svg+xml" href="/clover.svg">
+    <title>张瑞泽 · RAZER #0</title>
+  </head>
+  <body>
+    <main id="garden">
+      <canvas id="arena" aria-label="Boston · Razer #0"></canvas>
+      <header>
+        <div class="mark"><img src="/clover.svg" alt="">RAZER <span>#0</span></div>
+        <div class="switches">
+          <button type="button" id="replay" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></svg><span></span></button>
+          <button type="button" id="locale" aria-label="Switch to English">EN</button>
+        </div>
+      </header>
+      <section id="identity" aria-labelledby="name">
+        <svg class="court" viewBox="0 0 1280 660" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+          <defs>
+            <g id="key">
+              <path d="M0 225H250V435H0M0 50H195A310 310 0 0 1 195 610H0M52 289V371M68 278A52 52 0 0 1 68 382"/>
+              <path d="M250 252A78 78 0 0 1 250 408"/>
+              <path d="M250 252A78 78 0 0 0 250 408" stroke-dasharray="12 13"/>
+              <circle cx="65" cy="330" r="10"/>
+            </g>
+          </defs>
+          <path d="M1 1H1279V659H1ZM640 1V659"/>
+          <use href="#key"/>
+          <use href="#key" transform="translate(1280 0) scale(-1 1)"/>
+          <circle cx="640" cy="330" r="80"/>
+        </svg>
+        <div class="hero">
+          <div id="clock" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0">
+            <svg viewBox="0 0 320 320" aria-hidden="true">
+              <defs>
+                <path id="leaf" d="M0 0C-3-9-30-20-29-39C-28-55-10-57 0-45C10-57 28-55 29-39C30-20 3-9 0 0Z"/>
+                <path id="tick" d="M160 13v16"/>
+              </defs>
+              <circle cx="160" cy="160" r="155" stroke="#ceae74" stroke-opacity=".47"/>
+              <circle cx="160" cy="160" r="123" stroke="#547358" stroke-width="2"/>
+              <circle cx="160" cy="160" r="117" stroke="#93c5a5" stroke-width=".8" stroke-dasharray="1 5.126"/>
+              <g id="ticks"></g>
+              <g id="shamrock" transform="translate(160 95) scale(.8)">
+                <use href="#leaf"/><use href="#leaf" transform="rotate(120)"/><use href="#leaf" transform="rotate(240)"/>
+                <path d="M-2-2Q1 20-13 35L-7 40Q6 21 2-2Z"/>
+              </g>
+              <g id="digits" transform="translate(90 136)"></g>
+              <text x="160" y="252" text-anchor="middle">SHOT CLOCK</text>
+            </svg>
+          </div>
+          <p id="position"></p>
+          <h1 id="name">RAZER <span>ZHANG</span></h1>
+          <p id="education"></p>
+          <div id="opening">
+            <span role="status"></span>
+            <button type="button" id="enter" hidden><span></span><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M1 10h28m-9-8 9 8-9 8"/></svg></button>
+            <button type="button" id="retry" hidden></button>
+          </div>
+        </div>
+      </section>
+      <section id="movie" hidden inert aria-label="Tunnel Walk">
+        <div id="cinema">
+          <div id="lineup" style="opacity:0"><div id="subtitle"></div></div>
+          <div class="broadcast"><img src="/clover.svg" alt=""><span>RAZER <strong>#0</strong></span></div>
+          <div id="roster-tag" hidden><b></b><span></span></div>
+        </div>
+        <button id="skip" type="button"><span>SKIP</span><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M4 3v14l11-7zM18 3h2v14h-2z"/></svg></button>
+      </section>
+      <nav id="guides" hidden></nav>
+      <div id="hub-hint" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l6 17 2-7 7-2zM13 14l6 6M13 3v3m5-1-2 2m5 2h-2"/></svg>
+        <span></span>
+        <button id="reset-angle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z"/></svg></button>
+      </div>
+      <button id="timeout" type="button" hidden inert><span aria-hidden="true">◀</span> TIMEOUT</button>
+      <aside id="drawer" hidden inert aria-labelledby="panel-name">
+        <div id="panel-heading"><h2 id="panel-name"></h2></div>
+        <div id="panel-scroll" tabindex="0"><div id="panel-body"></div></div>
+      </aside>
+      <nav id="cameras" aria-label="Views">
+        <button type="button" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" id="camera" aria-expanded="false" aria-controls="angles">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/><circle cx="12" cy="12" r="4"/></svg>
+          <span></span><small></small>
+        </button>
+        <button type="button" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        <div id="angles" hidden></div>
+      </nav>
+      <footer>
+        <a id="email"></a>
+        <div><a id="github" rel="noreferrer" target="_blank"></a><a id="resume" rel="noreferrer" target="_blank"></a></div>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>

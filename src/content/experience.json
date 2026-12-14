@@ -1,0 +1,31 @@
+{
+  "internships": [
+    {
+      "id": "baai",
+      "dates": { "zh": "2026.08.05 – 至今", "en": "2026.08.05 – Present" },
+      "org": { "zh": "北京智源人工智能研究院（BAAI）· 智源大模型安全中心", "en": "Beijing Academy of Artificial Intelligence (BAAI) · Large Model Safety Center" },
+      "role": { "zh": "远程科研实习生", "en": "Remote Research Intern" },
+      "description": { "zh": "研究方向为大模型安全（AI Safety）。", "en": "I study AI safety, with a focus on large language models." },
+      "details": []
+    },
+    {
+      "id": "shanghai",
+      "dates": { "zh": "2026.06 – 2026.07", "en": "2026.06 – 2026.07" },
+      "org": { "zh": "上海自主智能无人系统科学中心", "en": "Shanghai Research Institute for Intelligent Autonomous Systems" },
+      "role": { "zh": "暑期科研实习生", "en": "Summer Research Intern" },
+      "description": {
+        "zh": "研究通用立体匹配，以第一作者完成 RMSI-Stereo 并投稿 ICASSP 2027。",
+        "en": "I worked on generalizable stereo matching and wrote RMSI-Stereo as first author. We submitted the paper to ICASSP 2027."
+      },
+      "publication": "rmsi",
+      "details": []
+    }
+  ],
+  "timeline": [
+    { "date": "2024.09", "text": { "zh": "入学华中科技大学信息安全专业", "en": "Started my degree in Information Security at HUST" } },
+    { "date": "2025", "awards": ["ns25", "merit25", "excellence25"] },
+    { "date": "2025.11", "awards": ["crypto25"] },
+    { "date": "2026.08", "awards": ["infosec26"] },
+    { "date": "2026", "awards": ["ns26", "merit26"] }
+  ]
+}

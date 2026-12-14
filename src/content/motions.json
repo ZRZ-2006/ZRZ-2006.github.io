@@ -1,0 +1,95 @@
+[
+  {
+    "name": "swagger-walk",
+    "frames": 168,
+    "markers": {},
+    "fps": 60
+  },
+  {
+    "name": "high-five-left",
+    "frames": 57,
+    "markers": {
+      "palm": 26
+    },
+    "partner": {
+      "translationMetres": [
+        0.6,
+        0,
+        0.831
+      ],
+      "yawDegrees": 180,
+      "side": "Left"
+    },
+    "fps": 60
+  },
+  {
+    "name": "high-five-right",
+    "frames": 57,
+    "markers": {
+      "palm": 26
+    },
+    "partner": {
+      "translationMetres": [
+        -0.6,
+        0,
+        0.831
+      ],
+      "yawDegrees": 180,
+      "side": "Right"
+    },
+    "fps": 60
+  },
+  {
+    "name": "star-dap",
+    "frames": 89,
+    "markers": {
+      "palm": 26,
+      "knuckles": 56
+    },
+    "partner": {
+      "translationMetres": [
+        -0.6,
+        0,
+        0.831
+      ],
+      "yawDegrees": 180,
+      "side": "Right"
+    },
+    "fps": 60
+  },
+  {
+    "name": "crowd-cheer",
+    "frames": 175,
+    "markers": {},
+    "fps": 60
+  },
+  {
+    "name": "clapping",
+    "frames": 70,
+    "markers": {
+      "beats": [
+        0,
+        17,
+        34,
+        52,
+        69
+      ]
+    },
+    "fps": 60
+  },
+  {
+    "name": "turnaround-fist-pump",
+    "frames": 198,
+    "markers": {
+      "planted": 56,
+      "salute": 103
+    },
+    "fps": 60
+  },
+  {
+    "name": "tunnel-jog",
+    "frames": 50,
+    "markers": {},
+    "fps": 60
+  }
+]

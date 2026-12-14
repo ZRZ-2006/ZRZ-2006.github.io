@@ -1,0 +1,8 @@
+[
+  { "id": "white", "number": 9, "name": { "zh": "德里克·怀特", "en": "Derrick White" }, "side": 1, "offset": 7.5, "star": false },
+  { "id": "pritchard", "number": 11, "name": { "zh": "佩顿·普里查德", "en": "Payton Pritchard" }, "side": -1, "offset": 11.4, "star": false },
+  { "id": "hauser", "number": 30, "name": { "zh": "萨姆·豪瑟", "en": "Sam Hauser" }, "side": 1, "offset": 15.3, "star": false },
+  { "id": "queta", "number": 88, "name": { "zh": "内米亚斯·克塔", "en": "Neemias Queta" }, "side": -1, "offset": 19.2, "star": false },
+  { "id": "george", "number": 13, "name": { "zh": "保罗·乔治", "en": "Paul George" }, "side": -1, "offset": 23.8, "star": true },
+  { "id": "tatum", "number": 0, "name": { "zh": "杰森·塔图姆", "en": "Jayson Tatum" }, "side": 1, "offset": 27.6, "star": true }
+]
