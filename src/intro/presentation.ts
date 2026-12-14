@@ -34,6 +34,21 @@ export function broadcast(){
   const first=document.createTextNode(''),second=document.createTextNode(''),ending=document.createElement('strong')
   sub.replaceChildren(first,document.createElement('br'),second,ending)
   let previous=''
+  // Exercise the translucent, shadowed text pass under the opaque loading
+  // screen. A fully opaque caption takes a different compositor path in
+  // Chrome and leaves a first-use stall when the announcement fades in.
+  async function warm(){
+    try{
+      for(let i=0;i<16;i++){
+        if(i%3===0)first.data=announcement[0].slice(0,1+i/3)
+        lineup.style.opacity=String(.2+i/24)
+        await new Promise(requestAnimationFrame)
+      }
+    }finally{
+      lineup.style.opacity='0'
+      first.data=''
+    }
+  }
   function frame(s:Shot){
     movie.dataset.flash=String(s.flash)
     cinema.style.setProperty('--scale',String(1-s.rise))
@@ -61,5 +76,5 @@ export function broadcast(){
       }
     }
   }
-  return {frame,show:()=>{movie.inert=false;movie.hidden=false},hide:()=>{movie.inert=true;movie.hidden=true}}
+  return {frame,warm,show:()=>{movie.inert=false;movie.hidden=false},hide:()=>{movie.inert=true;movie.hidden=true}}
 }

@@ -50,6 +50,7 @@ try{
       const at=performance.now()
       btn.click()
       if(root.dataset.mode!=='playing'||document.querySelector('#skip').hidden)throw Error('Missing cinema')
+      if(document.querySelector('#subtitle').textContent)throw Error('Stale caption at entry')
       let n=0,prev,first,final
       const list=[],tags=new Set()
       let cue='',subtitle='',flash=0
@@ -84,11 +85,8 @@ try{
   await page.waitForSelector('#clock')
   report.cold=await ready()
   console.log('Ready',report.cold)
-  await photo('clock')
-  await page.click('#locale')
-  assert.equal(await page.locator('#enter span').textContent(),'Enter the Garden')
-  await photo('clock-en')
-  await page.click('#locale')
+  // A screenshot or locale change can prime the browser's compositor.
+  // Test the same first click a new visitor makes before doing either.
   report.full=await play('#enter')
   console.log('Full',{...report.full,intervals:report.full.intervals.length})
   await photo('hub')
@@ -109,6 +107,13 @@ try{
   await page.waitForFunction(()=>document.querySelector('#roster-tag span')?.textContent==='DERRICK WHITE')
   await page.keyboard.press('Escape')
   await page.waitForSelector('#replay')
+  await page.reload()
+  await ready()
+  await photo('clock')
+  await page.click('#locale')
+  assert.equal(await page.locator('#enter span').textContent(),'Enter the Garden')
+  await photo('clock-en')
+  await page.click('#locale')
   assert.deepEqual(issues,[])
   report.interaction={skip:true,replayFull:true,escape:true,audioRequests:0,issues}
   writeFileSync(out+(built?'dist':'play')+'.json',JSON.stringify(report,null,2))
@@ -118,5 +123,7 @@ try{
     assert.ok(v.flash>.7&&v.tags.length===(mode==='full'?6:0),mode+' timing marks')
     assert.equal(v.subtitle,'AND NOW… STARTING AT POWER FORWARD… 6\'0½"… FROM HUAZHONG UNIVERSITY OF SCIENCE & TECHNOLOGY… NUMBER ZERO… RAZER ZHANG!')
     assert.ok(v.fps>=59.9&&v.p95<=16.8,mode+' frame budget')
+    const window=mode==='full'?[16490,16940]:[1980,2350]
+    assert.ok(v.over33.every(([t,interval])=>t<window[0]||t-interval>window[1]),mode+' caption stutter')
   }
 }finally{await browser.close();await server.close()}

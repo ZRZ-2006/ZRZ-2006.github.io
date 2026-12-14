@@ -138,7 +138,7 @@ export async function startArena(){
           live.intro(sourceTime(t,true))
         }
       }
-      await Promise.all([navigation.warm().finally(()=>{preparing=false}),primeReturn()])
+      await Promise.all([navigation.warm().finally(()=>{preparing=false}),primeReturn(),movie.warm()])
     }
     // Prime the compositor and the opening camera across actual frame
     // boundaries before the scoreboard reaches zero. Leave the first pose
